@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+     box-sizing: border-box;
+}
+.nav0{
+    padding:25px 60px;
+    background-color: blanchedalmond;
+}
+.logo img{
+    width: 150px;
+}
+.hero{
+    background-color: blanchedalmond;
+
+}
+.sec-text{
+    height: 20vh;
+    margin-left: 70px;
+    margin-top: 70px;
+}
+.app h2{
+    color: rgba(157, 158, 159, 0.701);
+}
+.sec2-text{
+    height: 20vh;
+    text-align: center;
+
+}
+.sec{
+    background-color: antiquewhite;
+}
+.span{
+    margin-left: 30px;
+}
+.Testimonials{
+    margin-top: 30px;
+    background-color: antiquewhite;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+.rev{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 40px;
+}
+.rev img{
+     width:80px ;
+}
+.right{
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+.right img{
+    width: 100%;
+    display: block;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    align-items:stretch;
+    background-color: rgba(208, 212, 214, 0.68);
+    /* display: grid;
+    grid-template-columns: repeat(5,1fr); */
+}
+.foot{
+    margin: 50px;
+}
+.foot img{
+    width:150px ;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #6b6b6b;
+    font-size: 32px;
+    
+   
+}
+
+.social-icons a:hover {
+    color: #cf711f;
+    ;
+}
